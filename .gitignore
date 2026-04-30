@@ -1,0 +1,10 @@
+# SQLite DB（本機產生的，不需要上傳）
+data.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
